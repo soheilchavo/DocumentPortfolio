@@ -17,55 +17,99 @@
             </div>
         </header>
 
+        <div class="tabs">
+            <button class="tab-button active" data-tab="projects">Projects</button>
+            <button class="tab-button" data-tab="3d-art">3D Art</button>
+        </div>
+
         <main>
-            <section class="project">
-                <div class="project-header">
-                    <h2><a href="https://soheilchavo.github.io/NormalNetSite/" target="_blank">NormalNet</a></h2>
-                    <span class="tech-stack">Python, PyTorch, OpenCV, NumPy, Pandas</span>
-                    <span class="date">Sept. 2024 - Jan. 2025</span>
-                </div>
-                <p class="project-link"><a href="https://medium.com/@soheil.chavo/albedo-to-pbr-generating-realistic-materials-using-a-cgan-e1c2847e5bbc" target="_blank">Read the Medium article →</a></p>
-                <div class="project-images">
-                    <img src="images/NormalNet1.webp" alt="NormalNet pipeline diagram" class="project-img">
-                    <img src="images/NormalNet2.webp" alt="NormalNet before and after comparison" class="project-img">
-                </div>
-                <ul>
-                    <li>Created a Blender plugin using Python to automate PBR generation for artists, cutting hours of work into seconds.</li>
-                    <li>Compiled and filtered training and validation datasets of diffuse and PBR maps in Python using NumPy and Pandas.</li>
-                    <li>Trained a U-Net generator and a CNN discriminator model for GAN architecture using PyTorch.</li>
-                    <li>Doubled model output resolution by implementing joint bilateral upsample filtering using OpenCV.</li>
-                </ul>
+            <section id="projects" class="tab-content active">
+                    <section class="project">
+                    <div class="project-header">
+                        <h2><a href="https://soheilchavo.github.io/NormalNetSite/" target="_blank">NormalNet</a></h2>
+                        <span class="tech-stack">Python, PyTorch, OpenCV, NumPy, Pandas</span>
+                        <span class="date">Sept. 2024 - Jan. 2025</span>
+                    </div>
+                    <p class="project-link"><a href="https://medium.com/@soheil.chavo/albedo-to-pbr-generating-realistic-materials-using-a-cgan-e1c2847e5bbc" target="_blank">Read the Medium article →</a></p>
+                    <div class="project-images">
+                        <img src="images/NormalNet1.webp" alt="NormalNet pipeline diagram" class="project-img">
+                        <img src="images/NormalNet2.webp" alt="NormalNet before and after comparison" class="project-img">
+                    </div>
+                    <ul>
+                        <li>Created a Blender plugin using Python to automate PBR generation for artists, cutting hours of work into seconds.</li>
+                        <li>Compiled and filtered training and validation datasets of diffuse and PBR maps in Python using NumPy and Pandas.</li>
+                        <li>Trained a U-Net generator and a CNN discriminator model for GAN architecture using PyTorch.</li>
+                        <li>Doubled model output resolution by implementing joint bilateral upsample filtering using OpenCV.</li>
+                    </ul>
+                </section>
+
+                <section class="project">
+                    <div class="project-header">
+                        <h2><a href="https://www.qracked.ca" target="_blank">Qracked</a></h2>
+                        <span class="tech-stack">React, Express.js, Node.js, HTML, CSS, MongoDB</span>
+                        <span class="date">March 2025 - Sept. 2025</span>
+                    </div>
+                    <div class="project-images">
+                        <img src="images/Qracked1.png" alt="Qracked platform interface" class="project-img">
+                    </div>
+                    <ul>
+                        <li>Built a competitive ranking platform for Queen's students using MERN (MongoDB, Express.js, React, Node.js).</li>
+                        <li>Developed 20+ REST API endpoints for database operations, Elo-based ranking, LinkedIn authentication and more.</li>
+                        <li>Achieved sub-400ms response times for main gameplay loop by implementing batch queries and connection caching.</li>
+                        <li>Integrated LinkedIn OAuth with Puppeteer web scraping for automatic profile creation with LinkedIn accounts.</li>
+                        <li>Deployed secure authentication system with bcrypt password hashing, email verification, and compliant data policies.</li>
+                    </ul>
+                </section>
+
+                <section class="project">
+                    <div class="project-header">
+                        <h2>Custom Neural Network Visualizer & Engine</h2>
+                        <span class="tech-stack">Java, Processing</span>
+                        <span class="date">Dec. 2023 - Jan. 2025</span>
+                    </div>
+                    <ul>
+                        <li>Developed multilayer perceptron framework using Java, designed visualization system for displaying neural networks, implemented stochastic gradient descent algorithm for deep learning, resulting in over 80% accuracy on MNIST.</li>
+                    </ul>
+                </section>
             </section>
 
-            <section class="project">
-                <div class="project-header">
-                    <h2><a href="https://www.qracked.ca" target="_blank">Qracked</a></h2>
-                    <span class="tech-stack">React, Express.js, Node.js, HTML, CSS, MongoDB</span>
-                    <span class="date">March 2025 - Sept. 2025</span>
+            <section id="3d-art" class="tab-content">
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-image="images/Art1.png">
+                        <img src="images/Art1.png" alt="3D Art 1" class="gallery-thumbnail">
+                    </div>
+                    <div class="gallery-item" data-image="images/Art2.png">
+                        <img src="images/Art2.png" alt="3D Art 2" class="gallery-thumbnail">
+                    </div>
+                    <div class="gallery-item" data-image="images/Art3.jpeg">
+                        <img src="images/Art3.jpeg" alt="3D Art 3" class="gallery-thumbnail">
+                    </div>
+                    <div class="gallery-item" data-image="images/Art4.jpeg">
+                        <img src="images/Art4.jpeg" alt="3D Art 4" class="gallery-thumbnail">
+                    </div>
+                    <div class="gallery-item" data-image="images/Art5.png">
+                        <img src="images/Art5.png" alt="3D Art 5" class="gallery-thumbnail">
+                    </div>
+                    <div class="gallery-item" data-image="images/Art6.jpeg">
+                        <img src="images/Art6.jpeg" alt="3D Art 6" class="gallery-thumbnail">
+                    </div>
+                    <div class="gallery-item" data-image="images/Art7.jpeg">
+                        <img src="images/Art7.jpeg" alt="3D Art 7" class="gallery-thumbnail">
+                    </div>
                 </div>
-                <div class="project-images">
-                    <img src="images/Qracked1.png" alt="Qracked platform interface" class="project-img">
-                </div>
-                <ul>
-                    <li>Built a competitive ranking platform for Queen's students using MERN (MongoDB, Express.js, React, Node.js).</li>
-                    <li>Developed 20+ REST API endpoints for database operations, Elo-based ranking, LinkedIn authentication and more.</li>
-                    <li>Achieved sub-400ms response times for main gameplay loop by implementing batch queries and connection caching.</li>
-                    <li>Integrated LinkedIn OAuth with Puppeteer web scraping for automatic profile creation with LinkedIn accounts.</li>
-                    <li>Deployed secure authentication system with bcrypt password hashing, email verification, and compliant data policies.</li>
-                </ul>
-            </section>
-
-            <section class="project">
-                <div class="project-header">
-                    <h2>Custom Neural Network Visualizer & Engine</h2>
-                    <span class="tech-stack">Java, Processing</span>
-                    <span class="date">Dec. 2023 - Jan. 2025</span>
-                </div>
-                <ul>
-                    <li>Developed multilayer perceptron framework using Java, designed visualization system for displaying neural networks, implemented stochastic gradient descent algorithm for deep learning, resulting in over 80% accuracy on MNIST.</li>
-                </ul>
             </section>
         </main>
+
+        <!-- Modal -->
+        <div id="image-modal" class="modal">
+            <span class="modal-close">&times;</span>
+            <img class="modal-image" src="" alt="">
+            <div class="modal-nav">
+                <button class="modal-prev">❮</button>
+                <button class="modal-next">❯</button>
+            </div>
+        </div>
     </div>
+    <script src="script.js"></script>
 </body>
 </html>
